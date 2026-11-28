@@ -29,7 +29,7 @@
     gibbs: img('Sir Philip Gibbs LCCN2014712242.jpg', 'Philip Gibbs', 'Bain News Service. Library of Congress'),
     bethmann: img('Theobald von Bethmann-Hollweg 1913.jpg', 'Theobald von Bethmann Hollweg', 'Public domain, 1913'),
     davis: img('Frontis--RH Davis portrait--Gallegher.jpg', 'Richard Harding Davis', 'Frontispiece portrait, 1891'),
-    hamilton: img('Général Ian Hamilton et l\'amiral de Robeck (posant sur le pont d\'un navire) - btv1b6909139v.jpg', 'Ian Hamilton (left) with Admiral de Robeck, 1915', 'Agence Rol. Bibliothèque nationale de France')
+    hamilton: img('Général Ian Hamilton et l\'amiral de Robeck (posant sur le pont d\'un navire) - btv1b6909139v.jpg', 'Ian Hamilton (right) with Admiral de Robeck, 1915', 'Agence Rol. Bibliothèque nationale de France')
   };
 
   const BATTLES = [
@@ -45,12 +45,12 @@
       sideLabels: { allied: 'Belgium', central: 'Germany' },
       commanders: { allied: 'King Albert I; Lt. Gen. Gérard Leman at Liège', central: 'Gen. Karl von Bülow, Gen. Alexander von Kluck, Maj. Gen. Erich Ludendorff' },
       forces: { allied: 'about 117,000 in the Belgian field army', central: 'about 750,000 in the three armies that crossed Belgium' },
-      casualties: { allied: 20000, central: 5300, kind: '(estimates for the siege of Liège, including prisoners)', note: 'About 6,000 Belgian and French civilians were shot or burned out by German troops in August and September 1914.' },
+      casualties: { allied: 20000, central: 5300, kind: '(estimates for the siege of Liège, including prisoners)', note: 'German troops killed about 6,500 Belgian and French civilians between August and October 1914.' },
       summary: 'Germany\'s war plan was to beat France in six weeks by marching around its border forts through neutral Belgium. Belgium refused to let the armies pass. The ring of forts at Liège held up the advance for nearly two weeks, until giant siege guns smashed them one by one. German troops then poured across the country and entered Brussels on August 20. Fearing civilian snipers, they shot hostages and burned towns, including the medieval university library at Louvain.',
       significance: 'The invasion of a neutral country brought Britain into the war, and what was done to Belgian civilians turned opinion in neutral countries, the United States among them, against Germany.',
       images: [
         img('Destruction of defences at Liège - Lüttich 1914.jpg', 'One of the forts of Liège after German siege guns destroyed it, August 1914.', 'Presse-Centrale, Berlin. Public domain.'),
-        img('Havoc of War - Ruins - Ruins of the Library at Louvain destroyed by the Germans in 1914. Photograph taken just after the departure of the Germans in 1918 - NARA - 31483961.jpg', 'The university library at Louvain, burned by German troops in August 1914, photographed in 1918.', 'American Red Cross. U.S. National Archives.')
+        img('Interior of the Famous Library at Louvain destroyed during World War I.jpg', 'Inside the university library at Louvain after German troops burned it in August 1914.', 'N. J. Boon, about 1915. Public domain.')
       ],
       journal: [
         {
@@ -78,7 +78,7 @@
       campaign: 'german-eighth',
       sideLabels: { allied: 'Russia', central: 'Germany' },
       commanders: { allied: 'Gen. Alexander Samsonov', central: 'Gen. Paul von Hindenburg, Maj. Gen. Erich Ludendorff, Lt. Col. Max Hoffmann' },
-      forces: { allied: 'about 190,000 in the Second Army', central: 'about 150,000 in the Eighth Army' },
+      forces: { allied: 'about 200,000 in the Second Army; counts run from 150,000 to 230,000', central: 'about 150,000 in the Eighth Army' },
       casualties: { allied: 122000, central: 13000, note: 'Estimates. About 92,000 Russians were taken prisoner; counts of their killed and wounded run from 30,000 to 78,000.' },
       summary: 'Russia invaded East Prussia with two armies far sooner than Germany expected. The two Russian commanders were far apart and sent their orders by radio without code, so the Germans read them. Leaving a thin screen in front of one army, the Germans moved almost everything they had by rail against the other, Samsonov\'s, and surrounded it in the forests and lakes. In four days the Second Army ceased to exist.',
       significance: 'The victory made heroes of Hindenburg and Ludendorff, who would end up running Germany\'s war. But Russia\'s quick attack had pulled German troops away from France just before the Battle of the Marne.',
@@ -151,7 +151,7 @@
       significance: 'The end of the war of movement in the West. For the next three and a half years the line here would shift by only a few miles.',
       images: [
         img('Brand-van-de-Lakenhallen-Ieper.jpg', 'The medieval Cloth Hall of Ypres on fire after German shelling, November 1914.', 'Photographer unknown. Public domain.'),
-        img('Gentlemen of India marching to chasten German hooligans 1914.jpg', 'Indian soldiers of the British army in France, 1914. Indian troops reached the Ypres front in late October.', 'National Army Museum, London.')
+        img('Gentlemen of India marching to chasten German hooligans 1914.jpg', 'Indian soldiers of the British army march through a French town, 1914, on a wartime postcard that keeps its printed caption. Indian troops reached the Ypres front in late October.', 'National Army Museum, London.')
       ],
       journal: [
         {
@@ -245,7 +245,7 @@
       forces: { allied: 'About 2 million Armenians lived in the empire in 1914', central: 'Carried out by police, soldiers, and released prisoners' },
       casualties: { allied: 0, central: 0, hideBars: true, heading: 'The dead', kind: '', note: 'Between 600,000 and 1.5 million Armenians died. Most historians put the number at about one million or more. Assyrian and Greek Christians were also killed in large numbers.' },
       summary: 'The Ottoman government accused its Armenian Christian minority of siding with Russia. On April 24, 1915, it arrested Armenian leaders in Constantinople. In the months that followed, Armenian men across Anatolia were taken away and shot, and women, children, and the old were marched south toward the Syrian desert without food or water. Most died on the way. The American ambassador, Henry Morgenthau, sent report after report to Washington and pleaded with Ottoman ministers to stop.',
-      significance: 'The first genocide of the twentieth century, and the event for which the word was later coined. The Turkish government still disputes that term; the United States formally recognized the genocide in 2019 and 2021.',
+      significance: 'One of the first genocides of the twentieth century, and one of the cases the lawyer Raphael Lemkin had in mind when he invented the word in 1944. The Turkish government still disputes that term; the United States formally recognized the genocide in 2019 and 2021.',
       images: [
         img('Armenian refugees at Van crowding around a public oven during 1915.png', 'Armenian refugees at Van crowd around a public oven, 1915.', 'From Ambassador Morgenthau\'s Story (1918).'),
         img('Henry Morgenthau, American Ambassador at Constantinople from 1913 until 1916.jpg', 'Henry Morgenthau, United States ambassador at Constantinople from 1913 to 1916.', 'Public domain, 1919.')
@@ -277,7 +277,7 @@
       sideLabels: { allied: 'Britain, France, Australia, and New Zealand', central: 'Ottoman Empire' },
       commanders: { allied: 'Gen. Sir Ian Hamilton, Lt. Gen. Sir William Birdwood', central: 'Gen. Otto Liman von Sanders, Esat Pasha, Lt. Col. Mustafa Kemal' },
       forces: { allied: 'about 490,000 over the campaign', central: 'about 315,000 over the campaign' },
-      casualties: { allied: 250000, central: 250000, note: 'Rough totals including the sick, who outnumbered the wounded. About 100,000 men died.' },
+      casualties: { allied: 250000, central: 250000, note: 'Rough totals including the sick, who outnumbered the wounded. More than 100,000 men died.' },
       summary: 'Hoping to knock the Ottoman Empire out of the war and open a sea route to Russia, the Allies landed on the narrow peninsula that guards the passage to Constantinople. The landings on April 25 were met at the water\'s edge. Australians and New Zealanders clung to a strip of beach and cliff they named Anzac Cove; the British were pinned at the tip. Eight months of trench fighting in heat, flies, and disease gained almost nothing, and the Allies slipped away by night that winter.',
       significance: 'A national memory for three countries: April 25 is Anzac Day in Australia and New Zealand, and the defense made the reputation of Mustafa Kemal, later Atatürk, founder of modern Turkey.',
       images: [
@@ -471,7 +471,7 @@
       commanders: { allied: 'Adm. Sir John Jellicoe; Rear Adm. William Sims, U.S. Navy', central: 'Adm. Henning von Holtzendorff' },
       forces: { allied: 'merchant ships of every nation, later sailing in convoys with destroyer escorts', central: 'about 110 submarines at the start, a third of them at sea at a time' },
       casualties: { allied: 0, central: 0, hideBars: true, heading: 'Losses', kind: '', note: 'U-boats sank about 6 million tons of shipping in 1917, with some 860,000 tons in April alone. Germany lost 63 submarines that year.' },
-      summary: 'Blockaded and hungry, Germany gambled. On February 1, 1917, its submarines began sinking every ship bound for Britain, neutral or not, without warning. The admirals promised to starve Britain out in six months, before American help could matter. In April one ship in four leaving British ports did not come back. Then the Allies began sailing merchant ships in groups guarded by warships, and losses fell. Meanwhile the sinkings, and a German offer of American territory to Mexico, brought the United States into the war on April 6.',
+      summary: 'Blockaded and hungry, Germany gambled. On February 1, 1917, its submarines began sinking every ship bound for Britain, neutral or not, without warning. The admirals promised to starve Britain out in five months, before American help could matter. In April one ship in four leaving British ports did not come back. Then the Allies began sailing merchant ships in groups guarded by warships, and losses fell. Meanwhile the sinkings, and a German offer of American territory to Mexico, brought the United States into the war on April 6.',
       significance: 'Germany\'s gamble failed twice over: Britain did not starve, and two million American soldiers crossed the Atlantic, almost none of them lost at sea.',
       images: [
         img('The German U-boat U-35 cruising in the Mediterranean, April 1917.jpg', 'The German submarine U-35 in the Mediterranean, April 1917.', 'German official photograph. Imperial War Museums.'),
@@ -533,7 +533,7 @@
       commanders: { allied: 'Gen. Luigi Cadorna', central: 'Gen. Otto von Below, Gen. Svetozar Boroević' },
       forces: { allied: 'about 400,000 in the Second Army', central: 'about 350,000, including seven German divisions' },
       casualties: { allied: 305000, central: 70000, note: 'About 265,000 of the Italian losses were prisoners. Another 300,000 men lost touch with their units in the retreat.' },
-      summary: 'Italy had attacked eleven times along the Isonzo River in two years and gained a few miles of mountain. In October 1917, German divisions joined the Austrians for a surprise attack in fog and rain, using gas and small fast-moving squads that slipped along the valley floors behind the Italian positions. The Italian Second Army fell apart. The retreat went on for seventy miles, to the Piave River, where the line finally held with British and French help.',
+      summary: 'Italy had attacked eleven times along the Isonzo River in two years and gained a few miles of mountain. In October 1917, German divisions joined the Austrians for a surprise attack in fog and rain, using gas and small fast-moving squads that slipped along the valley floors behind the Italian positions. The Italian Second Army fell apart. The retreat went on for more than sixty miles, to the Piave River, where the Italians finally held the line. British and French divisions arrived to back them up.',
       significance: 'One of the worst defeats of the war. Italy replaced its commander, treated its soldiers better, and held the Piave; a year later it broke the Austro-Hungarian army for good.',
       images: [
         img('Retraite italienne sur le Tagliamento apres la bataille de Caporetto en 1917.jpg', 'The Italian retreat to the Tagliamento River, from a French illustrated paper of December 1917.', 'Public domain.'),
@@ -870,7 +870,7 @@
       id: 'caporetto', name: 'The Breakthrough at Caporetto', side: 'central',
       army: 'German Fourteenth Army', commander: 'Otto von Below',
       start: '1917-10-24', end: '1917-11-10',
-      description: 'German and Austro-Hungarian troops broke out of the mountains onto the plain of Venice and advanced seventy miles in two weeks.',
+      description: 'German and Austro-Hungarian troops broke out of the mountains onto the plain of Venice and advanced more than sixty miles in two weeks.',
       path: [
         [46.18, 13.73, '1917-10-24', 'Tolmin'],
         [46.25, 13.58, '1917-10-24', 'Caporetto'],
@@ -975,8 +975,7 @@
     { title: 'Scenes from Italy\'s War', author: 'G. M. Trevelyan', year: 1919, url: 'https://archive.org/details/bwb_P9-ECT-837' },
     { title: '“And They Thought We Wouldn\'t Fight”', author: 'Floyd Gibbons', year: 1918, url: 'https://archive.org/details/andtheythoughtwe00gibb' },
     { title: 'Final Report of Gen. John J. Pershing', author: 'American Expeditionary Forces', year: 1919, url: 'https://archive.org/details/cu31924027816747' },
-    { title: 'The Times History of the War, vol. 9', author: 'The Times (London)', year: 1916, url: 'https://archive.org/details/in.ernet.dli.2015.203941' },
-    { title: 'Chronicling America: Historic American Newspapers', author: 'Library of Congress', year: 1918, url: 'https://www.loc.gov/collections/chronicling-america/' }
+    { title: 'The Times History of the War, vol. 9', author: 'The Times (London)', year: 1916, url: 'https://archive.org/details/in.ernet.dli.2015.203941' }
   ];
 
   const TOURS = [

@@ -26,7 +26,7 @@ CAMPAIGNS = [
   description="The strongest of Brusilov's four armies broke the Austro-Hungarian line in three days and took Lutsk, then was stopped in the marshes of the Stokhod River by German reinforcements.",
   path=[[50.62, 26.25, '1916-06-04', 'Rovno'], [50.75, 25.33, '1916-06-07', 'Lutsk'], [51.05, 24.95, '1916-07-07', 'The Stokhod River'], [51.15, 24.85, '1916-08-01', 'Stopped short of Kovel']]),
  dict(id='caporetto', name='The Breakthrough at Caporetto', side='central', army='German Fourteenth Army', commander='Otto von Below', start='1917-10-24', end='1917-11-10',
-  description="German and Austro-Hungarian troops broke out of the mountains onto the plain of Venice and advanced seventy miles in two weeks.",
+  description="German and Austro-Hungarian troops broke out of the mountains onto the plain of Venice and advanced more than sixty miles in two weeks.",
   path=[[46.18, 13.73, '1917-10-24', 'Tolmin'], [46.25, 13.58, '1917-10-24', 'Caporetto'], [46.09, 13.43, '1917-10-27', 'Cividale'], [46.06, 13.24, '1917-10-28', 'Udine'], [45.95, 12.90, '1917-11-02', 'The Tagliamento River'], [45.75, 12.25, '1917-11-10', 'The Piave River']]),
  dict(id='michael', name='Operation Michael', side='central', army='German Eighteenth Army', commander='Oskar von Hutier', start='1918-03-21', end='1918-04-04',
   description="The first and largest of Ludendorff's spring attacks drove forty miles across the old Somme battlefield toward the rail center of Amiens, and stopped ten miles short of it.",
@@ -111,8 +111,7 @@ SOURCES = [
  ("Scenes from Italy's War", 'G. M. Trevelyan', 1919, 'https://archive.org/details/bwb_P9-ECT-837'),
  ('“And They Thought We Wouldn\'t Fight”', 'Floyd Gibbons', 1918, 'https://archive.org/details/andtheythoughtwe00gibb'),
  ('Final Report of Gen. John J. Pershing', 'American Expeditionary Forces', 1919, 'https://archive.org/details/cu31924027816747'),
- ('The Times History of the War, vol. 9', 'The Times (London)', 1916, 'https://archive.org/details/in.ernet.dli.2015.203941'),
- ('Chronicling America: Historic American Newspapers', 'Library of Congress', 1918, 'https://www.loc.gov/collections/chronicling-america/')
+ ('The Times History of the War, vol. 9', 'The Times (London)', 1916, 'https://archive.org/details/in.ernet.dli.2015.203941')
 ]
 TOURS = [
  dict(id='why-the-deadlock', title='Why Did the War Bog Down?', grades='6–9', minutes=30,

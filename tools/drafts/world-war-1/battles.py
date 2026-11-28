@@ -16,7 +16,7 @@ BATTLES = [
   sideLabels=dict(allied='Belgium', central='Germany'),
   commanders=dict(allied='King Albert I; Lt. Gen. Gérard Leman at Liège', central='Gen. Karl von Bülow, Gen. Alexander von Kluck, Maj. Gen. Erich Ludendorff'),
   forces=dict(allied='about 117,000 in the Belgian field army', central='about 750,000 in the three armies that crossed Belgium'),
-  casualties=dict(allied=20000, central=5300, kind='(estimates for the siege of Liège, including prisoners)', note='About 6,000 Belgian and French civilians were shot or burned out by German troops in August and September 1914.'),
+  casualties=dict(allied=20000, central=5300, kind='(estimates for the siege of Liège, including prisoners)', note='German troops killed about 6,500 Belgian and French civilians between August and October 1914.'),
   summary="Germany's war plan was to beat France in six weeks by marching around its border forts through neutral Belgium. Belgium refused to let the armies pass. The ring of forts at Liège held up the advance for nearly two weeks, until giant siege guns smashed them one by one. German troops then poured across the country and entered Brussels on August 20. Fearing civilian snipers, they shot hostages and burned towns, including the medieval university library at Louvain.",
   significance="The invasion of a neutral country brought Britain into the war, and what was done to Belgian civilians turned opinion in neutral countries, the United States among them, against Germany.",
   journal=[
@@ -29,7 +29,7 @@ BATTLES = [
  dict(id='tannenberg', name='Tannenberg', start='1914-08-26', end='1914-08-30', lat=53.50, lng=20.13, place='East Prussia, Germany (now Poland)', theater='Eastern Front', result='central', campaign='german-eighth',
   sideLabels=dict(allied='Russia', central='Germany'),
   commanders=dict(allied='Gen. Alexander Samsonov', central='Gen. Paul von Hindenburg, Maj. Gen. Erich Ludendorff, Lt. Col. Max Hoffmann'),
-  forces=dict(allied='about 190,000 in the Second Army', central='about 150,000 in the Eighth Army'),
+  forces=dict(allied='about 200,000 in the Second Army; counts run from 150,000 to 230,000', central='about 150,000 in the Eighth Army'),
   casualties=dict(allied=122000, central=13000, note='Estimates. About 92,000 Russians were taken prisoner; counts of their killed and wounded run from 30,000 to 78,000.'),
   summary="Russia invaded East Prussia with two armies far sooner than Germany expected. The two Russian commanders were far apart and sent their orders by radio without code, so the Germans read them. Leaving a thin screen in front of one army, the Germans moved almost everything they had by rail against the other, Samsonov's, and surrounded it in the forests and lakes. In four days the Second Army ceased to exist.",
   significance="The victory made heroes of Hindenburg and Ludendorff, who would end up running Germany's war. But Russia's quick attack had pulled German troops away from France just before the Battle of the Marne.",
@@ -100,7 +100,7 @@ BATTLES = [
   sideLabels=dict(allied='Britain, France, Australia, and New Zealand', central='Ottoman Empire'),
   commanders=dict(allied='Gen. Sir Ian Hamilton, Lt. Gen. Sir William Birdwood', central='Gen. Otto Liman von Sanders, Esat Pasha, Lt. Col. Mustafa Kemal'),
   forces=dict(allied='about 490,000 over the campaign', central='about 315,000 over the campaign'),
-  casualties=dict(allied=250000, central=250000, note='Rough totals including the sick, who outnumbered the wounded. About 100,000 men died.'),
+  casualties=dict(allied=250000, central=250000, note='Rough totals including the sick, who outnumbered the wounded. More than 100,000 men died.'),
   summary="Hoping to knock the Ottoman Empire out of the war and open a sea route to Russia, the Allies landed on the narrow peninsula that guards the passage to Constantinople. The landings on April 25 were met at the water's edge. Australians and New Zealanders clung to a strip of beach and cliff they named Anzac Cove; the British were pinned at the tip. Eight months of trench fighting in heat, flies, and disease gained almost nothing, and the Allies slipped away by night that winter.",
   significance="A national memory for three countries: April 25 is Anzac Day in Australia and New Zealand, and the defense made the reputation of Mustafa Kemal, later Atatürk, founder of modern Turkey.",
   journal=[
@@ -116,7 +116,7 @@ BATTLES = [
   forces=dict(allied='About 2 million Armenians lived in the empire in 1914', central='Carried out by police, soldiers, and released prisoners'),
   casualties=dict(allied=0, central=0, hideBars=True, heading='The dead', kind='', note='Between 600,000 and 1.5 million Armenians died. Most historians put the number at about one million or more. Assyrian and Greek Christians were also killed in large numbers.'),
   summary="The Ottoman government accused its Armenian Christian minority of siding with Russia. On April 24, 1915, it arrested Armenian leaders in Constantinople. In the months that followed, Armenian men across Anatolia were taken away and shot, and women, children, and the old were marched south toward the Syrian desert without food or water. Most died on the way. The American ambassador, Henry Morgenthau, sent report after report to Washington and pleaded with Ottoman ministers to stop.",
-  significance="The first genocide of the twentieth century, and the event for which the word was later coined. The Turkish government still disputes that term; the United States formally recognized the genocide in 2019 and 2021.",
+  significance="One of the first genocides of the twentieth century, and one of the cases the lawyer Raphael Lemkin had in mind when he invented the word in 1944. The Turkish government still disputes that term; the United States formally recognized the genocide in 2019 and 2021.",
   journal=[
    dict(quote="When the Turkish authorities gave the orders for these deportations, they were merely giving the death warrant to a whole race; they understood this well, and, in their conversations with me, they made no particular attempt to conceal the fact.",
         who='Henry Morgenthau', role='United States ambassador to the Ottoman Empire, 1913–1916', side='civilian', date='Written in 1918', source=MORG, portrait='morgenthau',
