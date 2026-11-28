@@ -25,7 +25,8 @@
     montgomery: img('General Sir Bernard Montgomery in England, 1943 TR1036 (cropped).jpg', 'Bernard Montgomery', 'British official photograph, 1943. Imperial War Museums'),
     chamberlain: img('Chamberlain Neville (cropped).jpg', 'Neville Chamberlain', 'Public domain'),
     stalin: img('Joseph Stalin Cropped 1943 (3x4 cropped).jpg', 'Joseph Stalin', 'U.S. Army Signal Corps, Tehran, 1943'),
-    alexander: img('The Commander in Chief, Allied Armies in Italy, General Sir Harold Alexander, in Caserta, Italy, 4 May 1944 TR1775.jpg', 'Harold Alexander', 'British official photograph, 1944. Imperial War Museums')
+    alexander: img('The Commander in Chief, Allied Armies in Italy, General Sir Harold Alexander, in Caserta, Italy, 4 May 1944 TR1775.jpg', 'Harold Alexander', 'British official photograph, 1944. Imperial War Museums'),
+    marshall: img('General George C. Marshall, LOC portrait.jpg', 'George C. Marshall', 'Library of Congress, about 1944')
   };
 
   const BATTLES = [
@@ -997,7 +998,470 @@
           verified: true, ref: IA('in.ernet.dli.2015.183559', 'great day of victory over Germany has come'), refTitle: STALIN_SPEECHES
         }
       ]
+    },
+    // MORE-BATTLES:BEGIN (written by tools/drafts/world-war-2-more/emit.py)
+    {
+      id: 'norway',
+      name: 'The Norway Campaign',
+      start: '1940-04-09', end: '1940-06-10',
+      lat: 59.91, lng: 10.75,
+      place: 'Oslo, Trondheim, and Narvik, Norway',
+      theater: 'Western Europe',
+      result: 'axis',
+      commanders: { allied: 'Adm. Lord Cork, Lt. Gen. Claude Auchinleck, Gen. Carl Gustav Fleischer of Norway', axis: 'Gen. Nikolaus von Falkenhorst, Lt. Gen. Eduard Dietl' },
+      forces: { allied: 'about 38,000 British, French, and Polish troops beside the Norwegian army', axis: 'about 100,000' },
+      casualties: { allied: 6600, axis: 5300, note: 'Killed, wounded, and missing on land and at sea. Germany also lost three cruisers and ten destroyers, about half of its destroyer fleet.' },
+      summary: 'Germany\'s steel mills ran on Swedish iron ore, and in winter the ore came by ship from the Norwegian port of Narvik. On April 9, 1940, German troops took Denmark in a day and landed at ports all along the Norwegian coast at once, from warships and from the air. At Oslo, an old fortress sank a German cruiser and bought the king and government time to escape. British and French troops landed in central Norway and were driven out by German bombers within two weeks. The Allies did capture Narvik, on May 28, and gave it up days later because France was collapsing.',
+      significance: 'The failure brought down the British government. Neville Chamberlain resigned, and Winston Churchill became prime minister on May 10, the day Germany attacked in the West. Germany gained bases on the Atlantic, but its small navy never recovered from its losses here.',
+      images: [
+        img('The Second British Naval Action Off Narvik. 13 April 1940. A21.jpg', 'A German destroyer burns near Narvik after the British naval attack of April 13, 1940.', 'British official photograph. Imperial War Museums.'),
+        img('British troops arriving on the quayside at Namsos in Norway prior to evacuation, 2 May 1940. N108.jpg', 'British troops reach the dock at Namsos to be taken off, May 2, 1940.', 'Geoffrey Keating, British official photograph. Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'This is what Cromwell said to the Long Parliament when he thought it was no longer fit to conduct the affairs of the nation: You have sat too long here for any good you have been doing. Depart, I say, and let us have done with you. In the name of God, go.',
+          who: 'Leo Amery', role: 'Member of Parliament from Chamberlain\'s own party, speaking to the prime minister across the House in the debate on Norway', side: 'allied',
+          date: 'May 7, 1940', source: 'Speech in the House of Commons',
+          verified: true, ref: HANSARD + '1940/may/07/conduct-of-the-war', refTitle: 'Hansard, House of Commons, 7 May 1940'
+        }
+      ]
+    },
+    {
+      id: 'fall-of-france',
+      name: 'The Fall of France',
+      start: '1940-05-10', end: '1940-06-22',
+      lat: 49.7, lng: 4.94,
+      place: 'Sedan and the Meuse River to Paris, France',
+      theater: 'Western Europe',
+      result: 'axis',
+      campaign: 'sickle-cut',
+      commanders: { allied: 'Gen. Maurice Gamelin, then Gen. Maxime Weygand; Lord Gort', axis: 'Gen. Gerd von Rundstedt, Gen. Heinz Guderian, Gen. Fedor von Bock' },
+      forces: { allied: 'about 3.3 million French, British, Belgian, and Dutch troops', axis: 'about 3.3 million' },
+      casualties: { allied: 2260000, axis: 157000, note: 'About 1.9 million of the Allied losses were prisoners. Between 60,000 and 90,000 French soldiers were killed in six weeks.' },
+      summary: 'The Allies expected Germany to come through Belgium, as in 1914, and sent their best armies north to meet it. The main blow came farther south, through the wooded hills of the Ardennes, which French generals thought tanks could not cross. On May 13 German tanks crossed the Meuse River at Sedan under a storm of dive-bombers. In a week they reached the English Channel, cutting off the armies in Belgium, which escaped by sea from Dunkirk. In June the Germans turned south. Paris fell on June 14, and on June 22 France signed an armistice in the same railway car where Germany had surrendered in 1918.',
+      significance: 'France, thought to have the strongest army in Europe, was beaten in six weeks. Germany now held the coast from Norway to Spain, and Britain fought on alone.',
+      images: [
+        img('British troops and Belgian refugees on the Brussels-Louvain road, 12 May 1940. F4422.jpg', 'British troops heading into Belgium pass refugees going the other way, May 12, 1940.', 'British official photograph. Imperial War Museums.'),
+        img('The Fall of France 1940 HU93606.jpg', 'German soldiers march around the railway car at Compiègne where France signed the armistice, June 1940.', 'Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'Rather unpleasant day. The Fuehrer is terribly nervous. Frightened by his own success, he is afraid to take any chance and so would rather pull the reins on us.',
+          who: 'Gen. Franz Halder', role: 'Chief of the German Army General Staff, in his private diary, four days after the breakthrough at Sedan', side: 'axis',
+          date: 'May 17, 1940', source: 'The Halder War Journal, U.S. Army translation (1947)',
+          verified: true, ref: IA('HalderWarJournal', 'Frightened by his own success'), refTitle: 'The Halder War Journal, U.S. Army translation (1947)'
+        },
+        {
+          quote: 'What General Weygand called the “Battle of France” is over. I expect that the battle of Britain is about to begin. Upon this battle depends the survival of Christian civilisation. … Let us therefore brace ourselves to our duty and so bear ourselves that if the British Commonwealth and Empire lasts for a thousand years men will still say, “This was their finest hour.”',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, the day after France asked Germany for an armistice', side: 'allied',
+          date: 'June 18, 1940', source: 'Speech in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1940/jun/18/war-situation', refTitle: 'Hansard, House of Commons, 18 June 1940'
+        }
+      ]
+    },
+    {
+      id: 'blitz',
+      name: 'The Blitz',
+      start: '1940-09-07', end: '1941-05-11',
+      lat: 51.51, lng: -0.09,
+      place: 'London, Coventry, Liverpool, and other British cities',
+      theater: 'Western Europe',
+      result: 'allied', resultLabel: 'Britain held out',
+      sideLabels: { allied: 'Britain', axis: 'German air force' },
+      commanders: { allied: 'Air Chief Marshal Hugh Dowding, then Air Marshal Sholto Douglas; Gen. Frederick Pile, anti-aircraft guns', axis: 'Reich Marshal Hermann Göring, Field Marshal Albert Kesselring, Field Marshal Hugo Sperrle' },
+      forces: { allied: 'night fighters, anti-aircraft guns, and more than a million civil defense workers, most of them volunteers', axis: 'about 1,300 bombers at the start' },
+      casualties: { allied: 43000, axis: 0, hideBars: true, heading: 'Deaths', kind: '', note: 'About 43,000 British civilians were killed and about 139,000 injured. More than a million houses in London were destroyed or damaged.' },
+      summary: 'Having failed to destroy the Royal Air Force by day, Germany began bombing British cities by night. London was bombed on 57 nights in a row. On November 14 a single raid burned out the center of Coventry and its medieval cathedral. People slept in subway stations and backyard shelters, and hundreds of thousands of children were sent to the countryside. The raids tapered off in May 1941, when Germany moved its bombers east to attack the Soviet Union.',
+      significance: 'The bombing did not break British morale or stop British factories. Later in the war the Allies bombed German cities far more heavily, expecting a different result.',
+      images: [
+        img('The Home Front in Britain during the Second World War HU44272.jpg', 'Londoners sleep on the platform and tracks of Aldwych subway station, 1940.', 'Imperial War Museums.'),
+        img('Blitzaftermath.jpg', 'Firefighters at work in a London street after a night raid, about 1941.', 'New York Times Paris Bureau Collection. U.S. National Archives.'),
+        img('Winston Churchill at Coventry Cathedral cph.3a18421.jpg', 'Winston Churchill walks through the ruins of Coventry Cathedral, September 1941.', 'Library of Congress.')
+      ],
+      journal: [
+        {
+          quote: 'Long, dark months of trials and tribulations lie before us. Not only great dangers, but many more misfortunes, many shortcomings, many mistakes, many disappointments will surely be our lot. Death and sorrow will be the companions of our journey; hardship our garment; constancy and valour our only shield. We must be united, we must be undaunted, we must be inflexible.',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, a month into the nightly bombing of London', side: 'allied',
+          date: 'October 8, 1940', source: 'Speech in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1940/oct/08/war-situation', refTitle: 'Hansard, House of Commons, 8 October 1940'
+        }
+      ]
+    },
+    {
+      id: 'crete',
+      name: 'Greece and Crete',
+      start: '1941-04-06', end: '1941-06-01',
+      lat: 35.53, lng: 23.83,
+      place: 'Greece and the island of Crete',
+      theater: 'Mediterranean and North Africa',
+      result: 'axis',
+      commanders: { allied: 'Lt. Gen. Henry Maitland Wilson in Greece; Maj. Gen. Bernard Freyberg on Crete', axis: 'Field Marshal Wilhelm List in Greece; Gen. Kurt Student on Crete' },
+      forces: { allied: 'about 42,000 British, New Zealand, Australian, and Greek troops on Crete', axis: 'about 22,000 paratroopers and mountain troops sent to Crete' },
+      casualties: { allied: 17300, axis: 6600, kind: '(Crete only)', note: 'British Commonwealth forces, including the navy; about 12,000 of these were taken prisoner. More than 3,000 Germans were killed, most of them paratroopers.' },
+      summary: 'Italy invaded Greece in October 1940 and was thrown back. Hitler came to his ally\'s rescue: on April 6, 1941, Germany invaded Yugoslavia and Greece and overran both in three weeks. A British force sent from Egypt had to be taken off by sea. On May 20 Germany attacked the island of Crete entirely from the air, with paratroopers and gliders. The defenders shot them down by the hundreds, but the Germans captured one airfield and flew in reinforcements. The British navy took about 16,000 men off the island under air attack, losing three cruisers and six destroyers.',
+      significance: 'The first invasion carried out mainly from the air. German losses were so heavy that Hitler never tried another. The Allies drew the opposite lesson and built the airborne divisions that jumped into Normandy.',
+      images: [
+        img('German paratroopers and Ju 52 over Crete 1941.jpg', 'German paratroopers jump from transport planes over Crete, May 20, 1941.', 'Australian War Memorial.'),
+        img('Port view of a damaged German Junkers Ju52 troop transport aircraft Heraklion, Crete 1941 3785471.jpg', 'A German transport plane shot down by Australian gunners at Heraklion, Crete, May 20, 1941.', 'Australian War Memorial.')
+      ],
+      journal: [
+        {
+          quote: 'The choice was: Should Crete be defended without effective air support or should the Germans be permitted to occupy it without opposition? … I have tried to explain in a simple way that the moment it was proved that we could not crush the air-borne landings before the Fleet losses became too heavy to hold off longer a sea-borne landing, Crete was lost, and it was necessary to save what was possible of the Army.',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, answering critics in Parliament ten days after the evacuation', side: 'allied',
+          date: 'June 10, 1941', source: 'Speech in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1941/jun/10/defence-of-crete', refTitle: 'Hansard, House of Commons, 10 June 1941'
+        }
+      ]
+    },
+    {
+      id: 'bismarck',
+      name: 'The Hunt for the Bismarck',
+      start: '1941-05-24', end: '1941-05-27',
+      lat: 48.17, lng: -16.2,
+      place: 'North Atlantic, from the Denmark Strait to the waters west of France',
+      theater: 'Atlantic',
+      result: 'allied',
+      sideLabels: { allied: 'Royal Navy', axis: 'German navy' },
+      commanders: { allied: 'Adm. Sir John Tovey; Vice Adm. Lancelot Holland, killed aboard the Hood', axis: 'Adm. Günther Lütjens, Capt. Ernst Lindemann' },
+      forces: { allied: 'in the end, dozens of warships, including five battleships and two aircraft carriers', axis: 'the battleship Bismarck and the heavy cruiser Prinz Eugen' },
+      casualties: { allied: 1428, axis: 2100, heading: 'Deaths', kind: '', note: 'Of 1,418 men aboard the Hood, 3 survived. Of more than 2,200 aboard the Bismarck, about 115 survived.' },
+      summary: 'Germany\'s newest and largest battleship put to sea to attack the convoys feeding Britain. On May 24, between Iceland and Greenland, she met the battle cruiser Hood, for twenty years the pride of the Royal Navy, and blew her up in minutes. The Bismarck, leaking fuel, turned for France and for a day was lost. A flying boat found her; that evening old biplane torpedo bombers from the carrier Ark Royal jammed her rudder. The next morning British battleships pounded her into a wreck, and she sank.',
+      significance: 'Germany never again risked its big warships against the Atlantic convoys. From now on the battle of the Atlantic was fought by submarines.',
+      images: [
+        img('German Battleship Bismarck in the Grimstadfjord.jpg', 'The Bismarck in a Norwegian fjord on May 21, 1941, photographed from the cruiser sailing with her.', 'U.S. Naval History and Heritage Command.'),
+        img('HMS Hood (51) - March 17, 1924.jpg', 'HMS Hood in 1924. For twenty years she was the largest warship in the world.', 'Allan C. Green. State Library of Victoria.'),
+        img('HMS Ark Royal Swordfish.jpg', 'A Swordfish torpedo bomber returns to the carrier Ark Royal after attacking the Bismarck, May 1941.', 'Royal Navy official photograph. Imperial War Museums.'),
+        img('HMS Dorsetshire Bismarck survivors.jpg', 'Survivors from the Bismarck are pulled aboard the British cruiser Dorsetshire, May 27, 1941.', 'Royal Navy official photograph. Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'At dawn on Saturday morning the “Prince of Wales” and the “Hood” intercepted the two enemy vessels. I have no detailed account of the action, because events have been moving so rapidly, but the “Hood” was struck at about 23,000 yards by a shell which penetrated into one of her magazines, and blew up, leaving only very few survivors',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, telling Parliament about the chase while it was still going on', side: 'allied',
+          date: 'May 27, 1941', source: 'Statement in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1941/may/27/war-situation', refTitle: 'Hansard, House of Commons, 27 May 1941'
+        },
+        {
+          quote: 'I do not know whether I might venture, with great respect, to intervene for one moment. I have just received news that the “Bismarck” is sunk.',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, rising again a few minutes later after being handed a note', side: 'allied',
+          date: 'May 27, 1941', source: 'Statement in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1941/may/27/war-situation', refTitle: 'Hansard, House of Commons, 27 May 1941'
+        }
+      ]
+    },
+    {
+      id: 'tobruk',
+      name: 'Gazala and the Fall of Tobruk',
+      start: '1942-05-26', end: '1942-06-21',
+      lat: 32.08, lng: 23.96,
+      place: 'Gazala and Tobruk, Libya',
+      theater: 'Mediterranean and North Africa',
+      result: 'axis',
+      campaign: 'afrika-korps',
+      commanders: { allied: 'Gen. Claude Auchinleck, Lt. Gen. Neil Ritchie; Maj. Gen. Hendrik Klopper in Tobruk', axis: 'Gen. Erwin Rommel' },
+      forces: { allied: 'about 110,000 men and 840 tanks', axis: 'about 90,000 men and 560 tanks' },
+      casualties: { allied: 50000, axis: 3400, note: 'The Axis figure counts Germans only; Italian losses are not reliably recorded. About 33,000 of the Allied losses were the garrison of Tobruk, taken prisoner.' },
+      summary: 'For a year and a half two armies had chased each other back and forth along the coast of Libya. The port of Tobruk had held out through an eight-month siege in 1941. In May 1942 Rommel drove around the desert end of the British line at Gazala, was nearly trapped without fuel or water, and then destroyed the British tanks a few units at a time. The British Eighth Army retreated toward Egypt. On June 21 Tobruk, with its garrison and mountains of supplies, fell in a single day. Rommel followed to El Alamein, sixty miles from Alexandria.',
+      significance: 'The lowest point of Britain\'s war in the desert. Churchill heard the news in the White House, where President Roosevelt at once offered 300 new Sherman tanks. Two months later Britain changed its commanders, and in October those tanks fought at El Alamein.',
+      images: [
+        img('AustraliansAtTobruk.jpg', 'Australian soldiers in a front-line position during the first siege of Tobruk, August 1941.', 'British official photograph. Imperial War Museums.'),
+        img('The Campaign in North Africa 1940-1943 MH5577.jpg', 'British prisoners taken at Tobruk are marched away.', 'Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'The fall of Tobruk, with its garrison of about 25,000 men, in a single day was utterly unexpected. Not only was it unexpected by the House and the public at large, but by the War Cabinet, by the Chiefs of the Staff and by the General Staff of the Army.',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, defending his government against a motion of no confidence, which he won by 475 votes to 25. The number of prisoners turned out to be about 33,000.', side: 'allied',
+          date: 'July 2, 1942', source: 'Speech in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1942/jul/02/central-direction-of-the-war', refTitle: 'Hansard, House of Commons, 2 July 1942'
+        }
+      ]
+    },
+    {
+      id: 'dieppe',
+      name: 'The Dieppe Raid',
+      start: '1942-08-19', end: '1942-08-19',
+      lat: 49.93, lng: 1.08,
+      place: 'Dieppe, France',
+      theater: 'Western Europe',
+      result: 'axis',
+      sideLabels: { allied: 'Canada and Britain', axis: 'Germany' },
+      commanders: { allied: 'Vice Adm. Lord Louis Mountbatten, Maj. Gen. John Roberts', axis: 'Field Marshal Gerd von Rundstedt, Lt. Gen. Konrad Haase' },
+      forces: { allied: 'about 6,100, of whom nearly 5,000 were Canadian', axis: 'about 1,500 in and around the town, with reserves close by' },
+      casualties: { allied: 4200, axis: 600, note: 'Of 4,963 Canadians who sailed, 907 were killed and 1,946 taken prisoner. The Royal Air Force lost 106 aircraft, its worst single day of the war.' },
+      summary: 'Stalin and the Americans were pressing Britain to open a second front in France. As a test, a force made up mostly of Canadians was sent to seize the port of Dieppe for a day. Everything went wrong. Some of the landing craft ran into a German convoy in the night, so surprise was lost. At dawn the infantry landed on a beach of loose stones under cliffs lined with guns; the tanks could not get over the sea wall. After nine hours the survivors were taken off.',
+      significance: 'The Allies concluded that a defended port could not be taken head-on. Two years later they landed on open beaches in Normandy, behind a heavy bombardment, and brought their own harbors with them. Canadians still argue over whether those lessons needed to cost so much.',
+      images: [
+        img('The Royal Navy during the Second World War- the Dieppe Raid, August 1942 A11231.jpg', 'A landing craft heads for the shore at Dieppe behind a smoke screen, August 19, 1942.', 'Royal Navy official photograph. Imperial War Museums.'),
+        img('Canadian POWs, Dieppe.jpg', 'Canadian prisoners are led through Dieppe by German soldiers, August 19, 1942.', 'Library and Archives Canada.')
+      ],
+      journal: [
+        {
+          quote: 'The raid must be considered as a reconnaissance in force. It was a hard, savage clash such as are likely to become increasingly numerous as the War deepens. We had to get all the information necessary before launching operations on a much larger scale. … I, personally, regarded the Dieppe assault, to which I gave my sanction, as an indispensable preliminary to full-scale operations.',
+          who: 'Winston Churchill', role: 'Prime Minister of Britain, explaining the raid to Parliament three weeks later', side: 'allied',
+          date: 'September 8, 1942', source: 'Speech in the House of Commons', portrait: 'churchill',
+          verified: true, ref: HANSARD + '1942/sep/08/war-situation', refTitle: 'Hansard, House of Commons, 8 September 1942'
+        }
+      ]
+    },
+    {
+      id: 'torch',
+      name: 'Operation Torch',
+      start: '1942-11-08', end: '1942-11-11',
+      lat: 36.75, lng: 3.06,
+      place: 'Casablanca, Oran, and Algiers, French North Africa',
+      theater: 'Mediterranean and North Africa',
+      result: 'allied',
+      campaign: 'torch',
+      sideLabels: { allied: 'United States and Britain', axis: 'Vichy France' },
+      commanders: { allied: 'Lt. Gen. Dwight D. Eisenhower, Maj. Gen. George S. Patton, Adm. Sir Andrew Cunningham', axis: 'Adm. François Darlan, Gen. Charles Noguès' },
+      forces: { allied: 'about 107,000 in three landing forces', axis: 'about 125,000 French troops in Morocco and Algeria' },
+      casualties: { allied: 1200, axis: 3300, note: 'Killed and wounded in three days of fighting. Estimates.' },
+      summary: 'The first American ground offensive across the Atlantic did not land in Europe. It landed in Morocco and Algeria, colonies of France, whose government at Vichy worked with Germany. One of the three forces sailed straight from Virginia. The Americans hoped the French would not fire on them. In many places they did, for three days, until Admiral Darlan, a Vichy leader who happened to be in Algiers, ordered a cease-fire. Germany answered by occupying the rest of France and rushing troops into Tunisia.',
+      significance: 'It trapped the Axis armies in Africa between two Allied forces. The bargain with Darlan, a man who had served Hitler\'s allies, angered many people in Britain and America: an early case of the question of whom it is right to work with in order to win.',
+      images: [
+        img('The Royal Navy during the Second World War- Operation Torch, North Africa, November 1942 A12649.jpg', 'American troops come ashore from a British landing craft at Arzeu, near Oran, November 1942.', 'Royal Navy official photograph. Imperial War Museums.'),
+        img('The Royal Navy during the Second World War- Operation Torch, North Africa, November 1942 A12707.jpg', 'Troops move inland from the beach near Algiers, November 1942.', 'Royal Navy official photograph. Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'We come among you to repulse the cruel invaders who would remove forever your rights of self-government, your rights to religious freedom, and your rights to live your own lives in peace and security. We come among you solely to defeat and rout your enemies. Have faith in our words. We do not want to cause you any harm.',
+          who: 'President Franklin D. Roosevelt', role: 'Radio message to the French people, which he recorded in French and which was broadcast as the troops landed', side: 'allied',
+          date: 'November 7, 1942', source: 'Message printed in the Department of State Bulletin', portrait: 'fdr',
+          verified: true, ref: IA('sim_department-of-state-bulletin_1942-11-07_7_176', 'We come among you to repulse the cruel invaders'), refTitle: 'Department of State Bulletin, November 7, 1942'
+        }
+      ]
+    },
+    {
+      id: 'kasserine',
+      name: 'Kasserine Pass',
+      start: '1943-02-14', end: '1943-02-24',
+      lat: 35.26, lng: 8.74,
+      place: 'Sidi Bou Zid and Kasserine Pass, Tunisia',
+      theater: 'Mediterranean and North Africa',
+      result: 'axis', resultLabel: 'German attack, then withdrawal',
+      campaign: 'torch',
+      commanders: { allied: 'Gen. Dwight D. Eisenhower, Lt. Gen. Kenneth Anderson, Maj. Gen. Lloyd Fredendall', axis: 'Field Marshal Erwin Rommel, Gen. Hans-Jürgen von Arnim' },
+      forces: { allied: 'about 30,000 in the U.S. II Corps', axis: 'about 22,000' },
+      casualties: { allied: 6500, axis: 2000, note: 'Estimates. About 3,000 of the American losses were prisoners. The corps also lost 183 tanks.' },
+      summary: 'The first large fight between American and German soldiers. The American corps was spread thin along a line of desert passes, with its commander far in the rear. On February 14 two veteran German tank divisions destroyed an American armored force at Sidi Bou Zid. Within a week Rommel had broken through Kasserine Pass, and American units fell back fifty miles, leaving their equipment. British and American reinforcements and massed American artillery stopped the drive. Rommel, short of fuel and with the British Eighth Army behind him, pulled back.',
+      significance: 'A humiliating first lesson that the army learned from quickly. Eisenhower replaced the corps commander with George Patton and changed how the army trained, commanded, and used its aircraft. Three months later the Axis armies in Africa surrendered.',
+      images: [
+        img('SC 170121 - 2nd Bn. 16th Inf., marching through the Kasserine Pass, on to Kasserine and Farriana. Visa looking out east toward Kasserine through the pass. (52232229304).jpg', 'American infantry march back through Kasserine Pass after the Germans withdrew, February 26, 1943.', 'U.S. Army Signal Corps. U.S. National Archives.')
+      ],
+      journal: [
+        {
+          quote: 'Our present tactical difficulties resulted from my attempt to do possibly too much, coupled with the deterioration of resistance in the central mountainous area which began about January 17. … You would have been impressed could you have seen the magnificent display everywhere by the American enlisted men. I assure you that the troops that come out of this campaign are going to be battlewise and tactically efficient.',
+          who: 'Gen. Dwight D. Eisenhower', role: 'Allied commander in North Africa, in a radio message to the Army Chief of Staff in Washington during the battle', side: 'allied',
+          date: 'February 1943', source: 'Message quoted in the Biennial Report of the Chief of Staff of the United States Army, 1941 to 1943', portrait: 'eisenhower',
+          verified: true, ref: IA('sim_armed-forces-journal_1944-02-26_81_26', 'Our present tactical difficulties resulted'), refTitle: 'Army and Navy Journal, February 26, 1944, printing the Biennial Report of the Chief of Staff'
+        }
+      ]
+    },
+    {
+      id: 'hamburg',
+      name: 'Hamburg and the Bombing of Germany',
+      start: '1943-07-24', end: '1943-08-03',
+      lat: 53.55, lng: 9.99,
+      place: 'Hamburg, Germany',
+      theater: 'Western Europe',
+      result: 'allied', resultLabel: 'City destroyed',
+      sideLabels: { allied: 'British and American air forces', axis: 'Germany' },
+      commanders: { allied: 'Air Chief Marshal Sir Arthur Harris, Royal Air Force Bomber Command; Maj. Gen. Ira Eaker, U.S. Eighth Air Force', axis: 'Reich Marshal Hermann Göring; Karl Kaufmann, Nazi governor of Hamburg' },
+      forces: { allied: 'about 3,000 bomber flights in ten days, dropping some 9,000 tons of bombs', axis: 'night fighters and anti-aircraft guns, blinded by strips of foil dropped to jam their radar' },
+      casualties: { allied: 0, axis: 0, hideBars: true, heading: 'The dead', kind: '', note: 'About 37,000 people were killed in Hamburg, most of them on the night of July 27. In the whole war, Allied bombing killed between 400,000 and 600,000 German civilians, and about 80,000 British and American airmen died in the bombers.' },
+      summary: 'By 1943 Britain was bombing German cities by night and the United States was bombing factories by day. In late July the two air forces attacked Hamburg, Germany\'s second city, six times in ten days. On the night of July 27, in hot, dry weather, thousands of fires joined into one. It pulled in winds strong enough to uproot trees and burned eight square miles. About a million people fled the city. Later raids struck Berlin, the ball-bearing plants at Schweinfurt, and, in February 1945, Dresden.',
+      significance: 'The bombing forced Germany to keep fighters, guns, and about a million people at home defending its cities, and in 1944 it wrecked the country\'s fuel supply and railroads. It also killed hundreds of thousands of civilians. Whether it was right, and how much it shortened the war, has been argued ever since.',
+      images: [
+        img('Royal Air Force Bomber Command, 1942-1945. CL3400.jpg', 'Burned-out apartment blocks in the Eilbek district of Hamburg, photographed from the air in 1945.', 'Royal Air Force official photograph. Imperial War Museums.'),
+        img('Attack on Hamburg.jpg', 'A British Lancaster bomber is outlined against flares and fires over Hamburg, January 1943.', 'Royal Air Force official photograph. Imperial War Museums.'),
+        img('B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg', 'American B-17 bombers over Schweinfurt, August 17, 1943. Sixty bombers were lost that day.', 'U.S. Army Air Forces.')
+      ],
+      journal: [
+        {
+          quote: 'On three nights in late July and early August 1943 it struck Hamburg in perhaps the most devastating single city attack of the war—about one third of the houses of the city were destroyed and German estimates show 60,000 to 100,000 people killed. No subsequent city raid shook Germany as did that on Hamburg',
+          who: 'United States Strategic Bombing Survey', role: 'A team of American civilians and officers sent into Germany in 1945 to measure what the bombing had done. Later counts put the dead at about 37,000.', side: 'allied',
+          date: 'September 30, 1945', source: 'United States Strategic Bombing Survey, Summary Report (European War), September 30, 1945',
+          verified: true, ref: IA('101634748.nlm.nih.gov', 'the most devastating single city attack of the war'), refTitle: 'United States Strategic Bombing Survey, Summary Report (European War), September 30, 1945'
+        },
+        {
+          quote: 'The city attacks of the RAF prior to the autumn of 1944, did not substantially affect the course of German war production. German war production as a whole continued to increase.',
+          who: 'United States Strategic Bombing Survey', role: 'The same report, on the results of bombing cities', side: 'allied',
+          date: 'September 30, 1945', source: 'United States Strategic Bombing Survey, Summary Report (European War), September 30, 1945',
+          verified: true, ref: IA('101634748.nlm.nih.gov', 'did not substantially affect the course of German war production'), refTitle: 'United States Strategic Bombing Survey, Summary Report (European War), September 30, 1945'
+        }
+      ]
+    },
+    {
+      id: 'salerno',
+      name: 'Salerno',
+      start: '1943-09-09', end: '1943-09-18',
+      lat: 40.42, lng: 14.99,
+      place: 'Gulf of Salerno, Italy',
+      theater: 'Mediterranean and North Africa',
+      result: 'allied',
+      campaign: 'italy',
+      commanders: { allied: 'Lt. Gen. Mark W. Clark, Gen. Harold Alexander', axis: 'Field Marshal Albert Kesselring, Gen. Heinrich von Vietinghoff' },
+      forces: { allied: 'about 190,000 by the end', axis: 'about 100,000' },
+      casualties: { allied: 12500, axis: 3500, note: 'About 2,000 Allied soldiers were killed.' },
+      summary: 'The evening before the landing, Italy\'s surrender was announced by radio, and soldiers on the ships cheered, thinking the beaches would be empty. But the Germans had disarmed the Italian army and were waiting. The British and American halves of the beachhead were split by a river. On September 13 German tanks drove into the gap and came within two miles of the sea; cooks and clerks were handed rifles. Naval guns, bombers, and paratroopers dropped into the beachhead at night held the line, and the Germans pulled back north.',
+      significance: 'It showed that Italy\'s surrender would not end the fighting in Italy. Germany defended the peninsula mile by mile for another twenty months.',
+      images: [
+        img('THE ALLIED LANDINGS IN ITALY SEPTEMBER 1943 REGGIO TARANTO AND SALERNO.jpg', 'British troops and vehicles come off a landing ship at Salerno, September 9, 1943.', 'British official photograph. Imperial War Museums.'),
+        img('LCT-222 on beach with Jeep 1943.jpg', 'An American landing craft puts a jeep ashore on an Italian beach, about September 1943.', 'U.S. Army Signal Corps.')
+      ],
+      journal: [
+        {
+          quote: 'The enemy had suspected that we might undertake an amphibious operation against the Naples area, and as a result enemy reaction to the Salerno landings was swift and vigorous. … By 13 September the German XIV Panzer Corps was in action, and both the American and the British Corps were under heavy attack. The situation was critical.',
+          who: 'Gen. George C. Marshall', role: 'Chief of Staff of the U.S. Army, in his official report to the Secretary of War', side: 'allied',
+          date: 'Report dated September 1, 1945', source: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945', portrait: 'marshall',
+          verified: true, ref: IA('in.ernet.dli.2015.238204', 'enemy reaction to the Salerno landings was swift and vigorous'), refTitle: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945'
+        }
+      ]
+    },
+    {
+      id: 'kiev-1943',
+      name: 'The Dnieper and Kiev',
+      start: '1943-08-26', end: '1943-12-23',
+      lat: 50.45, lng: 30.52,
+      place: 'The Dnieper River and Kiev, Ukraine',
+      theater: 'Eastern Front',
+      result: 'allied',
+      campaign: 'soviet-south',
+      sideLabels: { allied: 'Soviet Union', axis: 'Germany' },
+      commanders: { allied: 'Gen. Nikolai Vatutin, Gen. Ivan Konev, Gen. Konstantin Rokossovsky', axis: 'Field Marshal Erich von Manstein' },
+      forces: { allied: 'about 2.6 million', axis: 'about 1.2 million' },
+      casualties: { allied: 1200000, axis: 400000, note: 'Very rough estimates for four months of fighting along the river. The German figure is especially uncertain.' },
+      summary: 'After Kursk the German army fell back to the Dnieper, the widest river in Ukraine, burning what it left behind. The Red Army reached the river in late September and crossed without waiting for bridges, on rafts, fishing boats, and barrels, at more than twenty places. In October General Vatutin secretly moved a whole tank army from a bridgehead south of Kiev to one north of it. It broke out on November 3 and took the city three days later, on the eve of the anniversary of the Russian Revolution.',
+      significance: 'The river line Hitler had counted on was gone, and the capital of Ukraine was free after 778 days. During the occupation, German forces had shot more than 33,000 of the city\'s Jews in two days at the ravine of Babi Yar.',
+      images: [
+        img('Переправа действующих частей Красной Армии через реку Днепр.jpg', 'Red Army soldiers cross the Dnieper on the way to Kiev, 1943.', 'Yefim Kopyt. Russian State Archives.'),
+        img('Kiev Kreschatik after liberation November 1943.jpg', 'Soviet infantry march down the ruined main street of Kiev, November 1943.', 'Arkady Shaikhet. Russian State Archives.')
+      ],
+      journal: [
+        {
+          quote: 'At dawn to-day, November 6, troops of the First Ukrainian front, as a result of a vigorously effected operation and daring outflanking manœuvre, captured by storm the capital of the Soviet Ukraine, the city of Kiev—the largest industrial centre and most important strategical centre of German defence on the right bank of the Dnieper.',
+          who: 'Joseph Stalin', role: 'Soviet leader and supreme commander; order read over the radio and followed by a salute of guns in Moscow', side: 'allied',
+          date: 'November 6, 1943', source: 'Order of the Day', portrait: 'stalin',
+          verified: true, ref: IA('in.ernet.dli.2015.183559', 'captured by storm the capital of the Soviet Ukraine'), refTitle: 'J. V. Stalin, War Speeches and Orders of the Day (1946)'
+        }
+      ]
+    },
+    {
+      id: 'falaise',
+      name: 'The Falaise Pocket',
+      start: '1944-08-12', end: '1944-08-21',
+      lat: 48.84, lng: 0.05,
+      place: 'Falaise, Argentan, and Chambois, Normandy, France',
+      theater: 'Western Europe',
+      result: 'allied',
+      campaign: 'overlord',
+      commanders: { allied: 'Gen. Bernard Montgomery, Lt. Gen. Omar Bradley, Lt. Gen. George S. Patton, Lt. Gen. Harry Crerar of Canada', axis: 'Field Marshal Günther von Kluge, then Field Marshal Walter Model' },
+      forces: { allied: 'American, British, and Canadian armies, with a Polish and a French armored division', axis: 'about 100,000 men inside the pocket' },
+      casualties: { allied: 0, axis: 0, hideBars: true, heading: 'Losses', kind: '', note: 'About 10,000 Germans were killed in the pocket and about 50,000 captured. Between 20,000 and 50,000 got out, without their tanks and guns. The Canadian army lost about 5,500 men closing the gap, and the Polish armored division about 1,400.' },
+      summary: 'After seven weeks penned into Normandy, the Americans broke out at the end of July. Hitler ordered a counterattack toward the coast, which pushed his armies deeper into a trap. Patton\'s army swung around behind them from the south while Canadians and Poles fought down from the north. The gap between them shrank to a few miles near the village of Chambois, and every German column trying to get through it was hit by artillery and fighter-bombers. Polish tanks held a hill in the middle of the escape route for two days, cut off. The gap closed on August 21.',
+      significance: 'The end of the Battle of Normandy. The German army in France was broken, and Paris was freed four days later. Historians still ask whether the gap could have been closed sooner.',
+      images: [
+        img('Canadian Advance Falaise Ruins.jpg', 'A Canadian tank and infantry search for snipers in the ruins of Falaise, August 17, 1944.', 'Library and Archives Canada.'),
+        img('Three French boys looking at a knocked-out German Panther tank in the Falaise pocket, Normandy, 25 August 1944. B9665.jpg', 'Three French boys look at a wrecked German tank in the Falaise pocket, August 25, 1944.', 'British official photograph. Imperial War Museums.')
+      ],
+      journal: [
+        {
+          quote: 'The Canadian forces had already outflanked the Germans in the north and were turning toward a juncture with the Americans pushing up from the south. Jerry had only one escape route left—a narrow gap still open between the advancing American and Canadian troops near Falaise and Trun.',
+          who: 'Pvt. Ben Frazier', role: 'Staff correspondent for Yank, the U.S. Army weekly, with the Canadian army. “Jerry” was soldiers\' slang for the Germans.', side: 'allied',
+          date: 'August 1944', source: 'Yank, the Army Weekly, October 13, 1944',
+          verified: true, ref: IA('per_yank_yank-the-army-weekly_1944-10-13_3_17', 'Jerry had only one escape route left'), refTitle: 'Yank, the Army Weekly, October 13, 1944'
+        },
+        {
+          quote: 'This pincers movement created the “Falaise pocket,” in which 100,000 enemy troops were captured, thousands more were killed or wounded, and thousands more thrown into disorder as they escaped toward the Seine',
+          who: 'Gen. George C. Marshall', role: 'Chief of Staff of the U.S. Army, in his official report. Later counts put the prisoners at about 50,000.', side: 'allied',
+          date: 'Report dated September 1, 1945', source: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945', portrait: 'marshall',
+          verified: true, ref: IA('in.ernet.dli.2015.238204', 'in which 100,000 enemy troops were captured'), refTitle: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945'
+        }
+      ]
+    },
+    {
+      id: 'paris',
+      name: 'The Liberation of Paris',
+      start: '1944-08-19', end: '1944-08-25',
+      lat: 48.857, lng: 2.352,
+      place: 'Paris, France',
+      theater: 'Western Europe',
+      result: 'allied',
+      campaign: 'overlord',
+      sideLabels: { allied: 'France and the United States', axis: 'Germany' },
+      commanders: { allied: 'Gen. Philippe Leclerc, French 2nd Armored Division; Col. Henri Rol-Tanguy, Resistance; Maj. Gen. Raymond Barton, U.S. 4th Infantry Division', axis: 'Gen. Dietrich von Choltitz' },
+      forces: { allied: 'Resistance fighters with few weapons, then a French armored division and an American infantry division', axis: 'about 20,000 in and around the city' },
+      casualties: { allied: 1700, axis: 16000, note: 'Estimates. About 1,000 Resistance fighters, 600 civilians, and 130 French soldiers were killed. Nearly 13,000 of the German losses were prisoners.' },
+      summary: 'Eisenhower meant to go around Paris, to save fuel and spare the city a street battle. Parisians did not wait. On August 19 the Resistance and the city\'s own police rose against the Germans. General de Gaulle pressed Eisenhower, who sent a French armored division to lead the way in. Its first tanks reached City Hall on the night of August 24. The German commander surrendered the next afternoon without carrying out Hitler\'s order to destroy the city. On August 26 de Gaulle walked down the Champs-Élysées through a vast crowd, with snipers still firing.',
+      significance: 'After four years of occupation, the French had helped free their own capital, and de Gaulle used that fact to establish a French government before anyone else could.',
+      images: [
+        img('Crowds of French patriots line the Champs Elysees.jpg', 'Crowds line the Champs-Élysées as French tanks pass the Arc de Triomphe, August 26, 1944.', 'Jack Downey, U.S. Office of War Information. Library of Congress.'),
+        img('The Liberation of Paris, 25 - 26 August 1944 HU66477.jpg', 'General Charles de Gaulle sets off down the Champs-Élysées, August 26, 1944.', 'Imperial War Museums.'),
+        img('American troops march down Champs-Elysees HD-SN-99-02719.JPG', 'American infantry march down the Champs-Élysées on August 29, 1944, on their way to the front.', 'U.S. Army.')
+      ],
+      journal: [
+        {
+          quote: 'On the roof of the Naval Ministry building, French gendarmes were stripping swastikas from the flagstaffs. One of the gendarmes, with a feeling for the dramatic, blew several blasts on his whistle to attract the attention of the crowd below. Then another gendarme handed him a Nazi banner. He held it over his head, blew his whistle again and threw it down to the crowd. There was a scramble for souvenirs and in a few moments the flag was torn to shreds.',
+          who: 'Pvt. Howard Katzander', role: 'Staff correspondent for Yank, the U.S. Army weekly, among the first American soldiers to enter the city', side: 'allied',
+          date: 'August 25, 1944', source: 'Yank, the Army Weekly, September 22, 1944',
+          verified: true, ref: IA('per_yank_yank-the-army-weekly_1944-09-22_3_14', 'threw it down to the crowd'), refTitle: 'Yank, the Army Weekly, September 22, 1944'
+        }
+      ]
+    },
+    {
+      id: 'budapest',
+      name: 'The Siege of Budapest',
+      start: '1944-12-26', end: '1945-02-13',
+      lat: 47.5, lng: 19.04,
+      place: 'Budapest, Hungary',
+      theater: 'Eastern Front',
+      result: 'allied',
+      sideLabels: { allied: 'Soviet Union and Romania', axis: 'Germany and Hungary' },
+      commanders: { allied: 'Marshal Rodion Malinovsky, Marshal Fyodor Tolbukhin', axis: 'SS Gen. Karl Pfeffer-Wildenbruch; Gen. Iván Hindy of Hungary' },
+      forces: { allied: 'about 170,000 in the siege itself', axis: 'about 79,000 German and Hungarian troops in the city' },
+      casualties: { allied: 280000, axis: 137000, note: 'Estimates by the historian Krisztián Ungváry for the siege and the German attempts to break it. About 38,000 civilians also died.' },
+      summary: 'Hungary was Germany\'s last ally. When its ruler tried to change sides in October 1944, the Germans replaced him with Hungarian fascists, the Arrow Cross. The Red Army closed a ring around Budapest on December 26, trapping some 800,000 civilians with the garrison. The fighting went on street by street for fifty days. Three German attempts to break in from outside failed. Inside the city, Arrow Cross gunmen shot thousands of Jews on the bank of the Danube, while a Swedish diplomat, Raoul Wallenberg, and others sheltered tens of thousands with protective papers.',
+      significance: 'One of the longest and bloodiest city battles of the war. It opened the road to Vienna, and it left Hungary under Soviet control for more than forty years.',
+      images: [
+        img('Előtérben a budai szerb templom, háttérben az Alexandriai Szent Katalin-plébániatemplom. Fortepan 2066.jpg', 'Ruined churches and houses below the Royal Palace in Budapest after the siege, 1945.', 'Fortepan.'),
+        img('Budapest, Lánchíd a Vigadó térről nézve. Fortepan 2048.jpg', 'The Chain Bridge over the Danube, blown up by the retreating Germans, 1945.', 'Fortepan.')
+      ],
+      journal: [
+        {
+          quote: 'Troops of the 2nd Ukrainian Front, assisted by troops of the 3rd Ukrainian Front, after one and a half month\'s siege and stubborn fighting under the difficult conditions of a large city, to-day, February 13, completed the rout of the encircled enemy grouping in Budapest, and so completely captured the capital of Hungary, the city of Budapest, a strategically important German defence centre on the roads to Vienna.',
+          who: 'Joseph Stalin', role: 'Soviet leader and supreme commander. The same order claims more than 110,000 prisoners, which is more men than the garrison had.', side: 'allied',
+          date: 'February 13, 1945', source: 'Order of the Day', portrait: 'stalin',
+          verified: true, ref: IA('in.ernet.dli.2015.183559', 'completed the rout of the encircled enemy grouping in Budapest'), refTitle: 'J. V. Stalin, War Speeches and Orders of the Day (1946)'
+        }
+      ]
+    },
+    {
+      id: 'rhine',
+      name: 'Remagen and the Rhine',
+      start: '1945-03-07', end: '1945-03-25',
+      lat: 50.579, lng: 7.244,
+      place: 'Remagen, Oppenheim, and Wesel, Germany',
+      theater: 'Western Europe',
+      result: 'allied',
+      campaign: 'overlord',
+      commanders: { allied: 'Gen. Dwight D. Eisenhower, Lt. Gen. Courtney Hodges, Lt. Gen. George S. Patton, Field Marshal Bernard Montgomery', axis: 'Field Marshal Walter Model, Field Marshal Albert Kesselring' },
+      forces: { allied: 'about 4 million Allied troops in the West', axis: 'about 60 divisions, most at a fraction of full strength' },
+      casualties: { allied: 0, axis: 0, hideBars: true, heading: 'Losses', kind: '', note: 'In the battles west of the Rhine in February and March, about 250,000 Germans were taken prisoner. About thirty American engineers died when the damaged bridge at Remagen fell into the river on March 17.' },
+      summary: 'The Rhine was the last great barrier in front of Germany, and the retreating Germans blew up its bridges one after another. On March 7 an American patrol came over a hill at the town of Remagen and saw a railroad bridge still standing. The demolition charges went off and failed to drop it. A company of infantry ran across under fire. Within a day 8,000 men were on the far bank. Patton\'s army crossed farther south in boats on March 22, and Montgomery crossed in the north the next night, with the largest single-day airborne drop of the war.',
+      significance: 'With the Rhine behind them the Allied armies surrounded the Ruhr, Germany\'s industrial heart, and more than 300,000 German soldiers in it. The war in the West had six weeks left.',
+      images: [
+        img('Ludendorff Bridge at Remagen.jpg', 'The Ludendorff Bridge at Remagen after American troops captured it, March 1945.', 'U.S. Army Signal Corps. U.S. National Archives.'),
+        img('Crossingtherhine.jpg', 'American soldiers crouch in an assault boat crossing the Rhine under fire at St. Goar, March 1945.', 'U.S. Army.')
+      ],
+      journal: [
+        {
+          quote: 'Such a windfall had been hoped for but not expected. The prompt seizure and exploitation of the crossing demonstrated American initiative and adaptability at its best, from the daring action of the platoon leader to the Army commander who quickly redirected all his moving columns in a demonstration of brilliant staff management.',
+          who: 'Gen. George C. Marshall', role: 'Chief of Staff of the U.S. Army, in his official report to the Secretary of War', side: 'allied',
+          date: 'Report dated September 1, 1945', source: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945', portrait: 'marshall',
+          verified: true, ref: IA('in.ernet.dli.2015.238204', 'had been hoped for but'), refTitle: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945'
+        }
+      ]
     }
+    // MORE-BATTLES:END
   ];
 
   // Waypoints: [lat, lng, 'YYYY-MM-DD', 'label']
@@ -1279,22 +1743,18 @@
     { date: '1940-04-09', title: 'Germany invades Denmark and Norway' },
     { date: '1940-05-10', title: 'Winston Churchill becomes prime minister' },
     { date: '1940-06-14', title: 'German troops enter Paris' },
-    { date: '1940-09-07', title: 'The Blitz on London begins' },
     { date: '1940-09-27', title: 'Germany, Italy, and Japan sign the Tripartite Pact' },
     { date: '1941-03-11', title: 'U.S. Lend-Lease Act signed' },
     { date: '1941-12-07', title: 'Japan attacks Pearl Harbor' },
     { date: '1941-12-11', title: 'Germany and Italy declare war on the United States' },
     { date: '1942-01-20', title: 'Wannsee Conference coordinates the murder of Europe\'s Jews' },
-    { date: '1942-11-08', title: 'Allied landings in Morocco and Algeria' },
     { date: '1943-01-24', title: 'Roosevelt and Churchill demand unconditional surrender' },
     { date: '1943-08-17', title: 'Sixty U.S. bombers lost over Schweinfurt and Regensburg' },
     { date: '1943-09-08', title: 'Italy surrenders; Germany occupies the country' },
     { date: '1943-11-28', title: 'Roosevelt, Churchill, and Stalin meet at Tehran' },
     { date: '1944-07-20', title: 'German officers\' plot to kill Hitler fails' },
-    { date: '1944-08-25', title: 'Paris liberated' },
     { date: '1945-02-04', title: 'Yalta Conference opens' },
     { date: '1945-02-13', title: 'Allied bombers destroy Dresden' },
-    { date: '1945-03-07', title: 'U.S. troops capture the Rhine bridge at Remagen' },
     { date: '1945-04-12', title: 'President Roosevelt dies; Harry Truman takes office' },
     { date: '1945-04-25', title: 'American and Soviet troops meet on the Elbe' },
     { date: '1945-04-30', title: 'Hitler kills himself in Berlin' },
@@ -1307,6 +1767,9 @@
     { title: 'Trial of the Major War Criminals before the International Military Tribunal, vol. 6', author: 'International Military Tribunal', year: 1947, url: 'https://archive.org/details/trialofmajorwarc6224gori' },
     { title: 'The Halder War Journal', author: 'Franz Halder; U.S. Army translation', year: 1947, url: 'https://archive.org/details/HalderWarJournal' },
     { title: 'The Department of State Bulletin, 1939–1944', author: 'U.S. Department of State', year: 1939, url: 'https://archive.org/details/sim_department-of-state-bulletin_1939-09-09_1_11' },
+    { title: 'Biennial Report of the Chief of Staff of the United States Army, July 1, 1943, to June 30, 1945', author: 'Gen. George C. Marshall', year: 1945, url: 'https://archive.org/details/in.ernet.dli.2015.238204' },
+    { title: 'Biennial Report of the Chief of Staff of the United States Army, 1941 to 1943, as printed in the Army and Navy Journal', author: 'Gen. George C. Marshall', year: 1944, url: 'https://archive.org/details/sim_armed-forces-journal_1944-02-26_81_26' },
+    { title: 'United States Strategic Bombing Survey: Summary Report (European War)', author: 'U.S. Strategic Bombing Survey', year: 1945, url: 'https://archive.org/details/101634748.nlm.nih.gov' },
     { title: 'Yank, the Army Weekly', author: 'U.S. Army', year: 1945, url: 'https://archive.org/details/1945-01-05YankMagazine-nsia' },
     { title: 'Cross-Channel Attack (United States Army in World War II)', author: 'Gordon A. Harrison', year: 1951, url: 'https://archive.org/details/CMHPub741CrossChannelAttack' },
     { title: 'Normandy (U.S. Army Campaigns of World War II)', author: 'U.S. Army Center of Military History', year: 1994, url: 'https://archive.org/details/NormandyCmh72-18' },
@@ -1426,6 +1889,7 @@
     'The photographs chosen for the camps show survivors, not the dead. More graphic images exist in the linked sources.',
     'The Soviet Union signed a pact with Germany in 1939 and invaded Poland alongside it. It appears on the Allied side in this atlas only from June 1941, when Germany attacked it.',
     'The base map shows modern borders and place names. Leningrad is now St. Petersburg, Stalingrad is Volgograd, and Poland, Germany, and the countries of the former Soviet Union have very different borders today.',
+    'The entries for the Blitz and for Hamburg describe the bombing of cities, in which tens of thousands of civilians died. The entry for Kiev mentions the massacre at Babi Yar, and the entry for Budapest the shooting of Jews by Hungarian fascists.',
     'Casualty figures for the Eastern Front are estimates that vary widely between sources.',
     'German and Russian documents appear in translations made by Allied government translators in the 1940s.'
   ];
