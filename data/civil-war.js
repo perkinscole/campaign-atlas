@@ -2425,6 +2425,104 @@
       ],
       "wilsons-creek": [
         { paper: "The New York Herald", place: "New York, N.Y.", date: "1861-08-14", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_marcus_ver01:data:sn83030313:00271743385:1861081401:0591/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030313/1861-08-14/ed-1/?sp=1&q=lyon" }
+      ],
+      "hampton-roads": [
+        { paper: "The Daily Dispatch", place: "Richmond, Va.", date: "1862-03-14", page: 1, label: "Southern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024738:00280777985:1862031401:0247/pct:45.75,22.18,34.00,30.91/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024738/1862-03-14/ed-1/?sp=1&q=merrimac" }
+      ],
+      shiloh: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-04-11", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530704:1862041101:0693/pct:47.60,7.77,34.00,30.22/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-04-11/ed-1/?sp=1&q=pittsburg" }
+      ],
+      "new-orleans": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-04-29", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530704:1862042901:0833/pct:8.74,48.89,34.00,30.01/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-04-29/ed-1/?sp=1&q=orleans" }
+      ],
+      "seven-days": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-07-04", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530716:1862070401:0499/pct:23.94,15.61,34.00,29.90/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-07-04/ed-1/?sp=1&q=chickahominy" },
+        { paper: "The Daily Dispatch", place: "Richmond, Va.", date: "1862-07-07", page: 1, label: "Southern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_kelso_ver01:data:sn84024738:00280778060:1862070701:0015/pct:24.22,5.64,34.00,30.96/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024738/1862-07-07/ed-1/?sp=1&q=richmond" }
+      ],
+      "second-bull-run": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-09-01", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530728:1862090101:0007/pct:0.00,6.03,34.00,30.32/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-09-01/ed-1/?sp=1&q=bull" }
+      ],
+      "south-mountain": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-09-16", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530728:1862091601:0115/pct:0.89,2.09,34.00,30.40/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-09-16/ed-1/?sp=1&q=mountain" }
+      ],
+      antietam: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-09-20", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530728:1862092001:0147/pct:46.10,8.05,34.00,30.16/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-09-20/ed-1/?sp=1&q=sharpsburg" }
+      ],
+      perryville: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1862-10-10", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530728:1862101001:0287/pct:0.00,46.65,34.00,29.67/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1862-10-10/ed-1/?sp=1&q=perryville" }
+      ],
+      fredericksburg: [
+        { paper: "The New York Herald", place: "New York, N.Y.", date: "1862-12-14", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_deadnettle_ver01:data:sn83030313:00271743427:1862121401:0856/pct:0.00,10.03,34.00,30.04/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030313/1862-12-14/ed-1/?sp=1&q=fredericksburg" }
+      ],
+      chancellorsville: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-05-08", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863050801:0055/pct:63.49,32.68,34.00,30.27/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1863-05-08/ed-1/?sp=1&q=chancellorsville" }
+      ],
+      "champion-hill": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-05-19", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863051901:0125/pct:13.58,51.17,34.00,30.00/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1863-05-19/ed-1/?sp=1&q=jackson" }
+      ],
+      vicksburg: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-07-08", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863070801:0441/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1863-07-08/ed-1/?sp=1&q=vicksburg" },
+        { paper: "The Daily Dispatch", place: "Richmond, Va.", date: "1863-07-09", page: 1, label: "Southern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_johnhenry_ver01:data:sn84024738:00280778072:1863070901:0018/pct:66.00,30.30,34.00,30.77/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024738/1863-07-09/ed-1/?sp=1&q=vicksburg" }
+      ],
+      "brandy-station": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-06-11", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863061101:0269/pct:16.05,27.91,34.00,30.38/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1863-06-11/ed-1/?sp=1&q=brandy" }
+      ],
+      gettysburg: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-07-04", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863070401:0413/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1863-07-04/ed-1/?sp=1&q=gettysburg" },
+        { paper: "The Daily Dispatch", place: "Richmond, Va.", date: "1863-07-07", page: 1, label: "Southern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_johnhenry_ver01:data:sn84024738:00280778072:1863070701:0014/pct:66.00,53.16,34.00,30.77/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024738/1863-07-07/ed-1/?sp=1&q=gettysburg" }
+      ],
+      "fort-wagner": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-07-20", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530741:1863072001:0521/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1863-07-20/ed-1/?sp=1&q=charleston" },
+        { paper: "The Daily Dispatch", place: "Richmond, Va.", date: "1863-07-24", page: 1, label: "Southern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_johnhenry_ver01:data:sn84024738:00280778072:1863072401:0044/pct:24.85,34.52,34.00,31.15/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024738/1863-07-24/ed-1/?sp=1&q=charleston" }
+      ],
+      chickamauga: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-09-24", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530753:1863092401:0175/pct:0.00,42.43,34.00,30.02/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1863-09-24/ed-1/?sp=1&q=rosecrans" }
+      ],
+      chattanooga: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1863-11-27", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_basic_ver02:data:sn83030213:00206530753:1863112701:0651/pct:0.00,36.11,34.00,30.36/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1863-11-27/ed-1/?sp=1&q=chattanooga" }
+      ],
+      "fort-pillow": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-04-16", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530765:1864041601:0775/pct:49.02,10.28,34.00,29.72/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1864-04-16/ed-1/?sp=1&q=pillow" }
+      ],
+      wilderness: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-05-09", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530777:1864050901:0059/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1864-05-09/ed-1/?sp=1&q=grant" }
+      ],
+      spotsylvania: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-05-11", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530777:1864051101:0075/pct:0.00,9.69,34.00,29.72/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1864-05-11/ed-1/?sp=1&q=spottsylvania" }
+      ],
+      "cold-harbor": [
+        { paper: "The New York Herald", place: "New York, N.Y.", date: "1864-06-05", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_houseleek_ver01:data:sn83030313:00271743488:1864060501:0346/pct:0.50,31.09,34.00,29.91/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030313/1864-06-05/ed-1/?sp=1&q=harbor" }
+      ],
+      petersburg: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1865-04-05", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530790:1865040501:0645/pct:0.00,69.92,34.00,30.08/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1865-04-05/ed-1/?sp=1&q=petersburg" },
+        { paper: "Richmond Whig", place: "Richmond, Va.", date: "1865-04-10", page: 1, label: "Richmond newspaper, printed under Union occupation", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hanoverian_ver01:data:sn84024669:00414184765:1865041001:0157/pct:61.44,12.58,34.00,26.87/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024669/1865-04-10/ed-1/?sp=1&q=petersburg" }
+      ],
+      monocacy: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-07-11", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530777:1864071101:0495/pct:0.00,4.57,34.00,30.06/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1864-07-11/ed-1/?sp=1&q=wallace" }
+      ],
+      atlanta: [
+        { paper: "The New York Herald", place: "New York, N.Y.", date: "1864-09-04", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_deadnettle_ver01:data:sn83030313:0027174349A:1864090401:0044/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030313/1864-09-04/ed-1/?sp=1&q=sherman" }
+      ],
+      "cedar-creek": [
+        { paper: "The New York Herald", place: "New York, N.Y.", date: "1864-10-23", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_deadnettle_ver01:data:sn83030313:0027174349A:1864102301:0438/pct:0.00,5.15,34.00,29.26/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030313/1864-10-23/ed-1/?sp=1&q=sheridan" }
+      ],
+      savannah: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-12-23", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530789:1864122301:0779/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1864-12-23/ed-1/?sp=1&q=sherman" }
+      ],
+      franklin: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-12-02", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530789:1864120201:0635/pct:0.00,1.96,34.00,29.95/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1864-12-02/ed-1/?sp=1&q=hood" }
+      ],
+      nashville: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1864-12-17", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530789:1864121701:0739/pct:48.03,7.52,34.00,30.31/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1864-12-17/ed-1/?sp=1&q=nashville" }
+      ],
+      bentonville: [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1865-03-24", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530790:1865032401:0563/pct:0.00,0.00,100.00,42.00/640,/0/default.jpg", wide: true, url: "https://www.loc.gov/resource/sn83030213/1865-03-24/ed-1/?sp=1&q=bentonville" }
+      ],
+      "sailors-creek": [
+        { paper: "New-York Daily Tribune", place: "New York, N.Y.", date: "1865-04-08", page: 1, label: "Northern newspaper", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_cobol_ver02:data:sn83030213:00206530790:1865040801:0669/pct:0.20,28.91,34.00,30.10/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn83030213/1865-04-08/ed-1/?sp=1&q=ewell" }
+      ],
+      appomattox: [
+        { paper: "Richmond Whig", place: "Richmond, Va.", date: "1865-04-13", page: 1, label: "Richmond newspaper, printed under Union occupation", clip: "https://tile.loc.gov/image-services/iiif/service:ndnp:vi:batch_vi_hanoverian_ver01:data:sn84024669:00414184765:1865041301:0181/pct:38.41,23.71,34.00,26.72/520,/0/default.jpg", url: "https://www.loc.gov/resource/sn84024669/1865-04-13/ed-1/?sp=1&q=lee" }
       ]
     },
     reels: {  }
