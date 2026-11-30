@@ -67,5 +67,16 @@ module.exports = {
     ['Black Sea', 43.3, 34.5, 1, 'water'], ['English Channel', 50.15, -1.6, 3, 'water'], ['Adriatic Sea', 43.2, 15.2, 3, 'water'],
     ['Poland (Russia)', 51.6, 20.3, 2, 'region'], ['Alsace-Lorraine (Germany)', 48.75, 6.9, 3, 'region'], ['Galicia', 49.6, 23.0, 3, 'region'], ['East Prussia', 54.1, 21.2, 3, 'region'],
     ['Bosnia', 44.3, 17.8, 3, 'region'], ['Armenia', 39.3, 40.2, 2, 'region'], ['Flanders', 50.95, 3.2, 3, 'region']
+  ],
+  // Longitudes east of the date line are written as 180 to 250.
+  'world-war-2-pacific': [
+    ['Tokyo', 35.68, 139.69, 1, 'capital'], ['Chungking', 29.56, 106.55, 1, 'capital'], ['Manila', 14.60, 120.98, 1], ['Singapore', 1.29, 103.85, 1], ['Pearl Harbor', 21.35, 202.05, 1],
+    ['Nanking', 32.06, 118.80, 2], ['Shanghai', 31.23, 121.47, 2], ['Peiping', 39.90, 116.40, 2], ['Hong Kong', 22.30, 114.17, 2], ['Rangoon', 16.80, 96.15, 2], ['Batavia', -6.18, 106.83, 2],
+    ['Saigon', 10.78, 106.70, 2], ['Bangkok', 13.75, 100.50, 2, 'capital'], ['Calcutta', 22.57, 88.36, 2], ['Rabaul', -4.20, 152.17, 2], ['Port Moresby', -9.44, 147.18, 2], ['Darwin', -12.46, 130.84, 2],
+    ['Brisbane', -27.47, 153.03, 2], ['Truk', 7.42, 151.78, 2], ['Wake Island', 19.28, 166.65, 2], ['Vladivostok', 43.12, 131.89, 2], ['Mukden', 41.80, 123.43, 2], ['San Francisco', 37.77, 237.58, 2],
+    ['Seoul (Keijo)', 37.57, 126.98, 3], ['Hsinking', 43.88, 125.32, 3], ['Hanoi', 21.03, 105.85, 3], ['Osaka', 34.69, 135.50, 3], ['Hiroshima', 34.39, 132.46, 3], ['Nagasaki', 32.75, 129.88, 3],
+    ['Sydney', -33.87, 151.21, 3], ['Nouméa', -22.27, 166.45, 3], ['Kwajalein', 9.19, 167.42, 3], ['Guam', 13.45, 144.78, 3], ['Dutch Harbor', 53.89, 193.46, 3], ['Attu', 52.90, 172.90, 3],
+    ['Los Angeles', 34.05, 241.76, 3], ['Seattle', 47.61, 237.67, 3], ['Canton', 23.13, 113.26, 3], ['Kunming', 25.04, 102.71, 3], ['Mandalay', 21.97, 96.08, 3], ['Lae', -6.73, 147.00, 3],
+    ['Balikpapan', -1.27, 116.83, 3], ['Kuala Lumpur', 3.14, 101.69, 3], ['Hankow', 30.58, 114.27, 3], ['Tinian', 15.00, 145.63, 3]
   ]
 };

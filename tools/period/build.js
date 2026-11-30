@@ -12,8 +12,8 @@
    exact wherever a boundary has not moved since. Place lists are in places.js. */
 'use strict';
 const fs = require('fs'), path = require('path');
-const [neFile, w38File, w14File] = process.argv.slice(2);
-if (!neFile || !w38File || !w14File) { console.error('usage: build.js <natural-earth admin-1 geojson> <world_1938 geojson> <world_1914 geojson>'); process.exit(1); }
+const [neFile, w38File, w14File, w45File] = process.argv.slice(2);
+if (!neFile || !w38File || !w14File) { console.error('usage: build.js <natural-earth admin-1 geojson> <world_1938 geojson> <world_1914 geojson> [world_1945 geojson]'); process.exit(1); }
 const PLACES = require('./places.js');
 const OUT = path.join(__dirname, '..', '..', 'data', 'period');
 const R = 1000, rnd = n => Math.round(n * R) / R;
@@ -218,3 +218,68 @@ const NE_CREDIT = 'State lines made from Natural Earth (public domain).';
     features: F, places: PLACES['world-war-1']
   });
 })();
+
+// ---- Asia and the Pacific, 1937-1945, from historical-basemaps (1945 and 1938 files). ----
+// Longitudes east of the date line are written as 180 to 250 so the Pacific draws as one map.
+// Colors follow each territory as Japan takes it and the Allies take it back.
+if (w45File) (function pacific() {
+  const J = 'japan', A = 'allied', N = 'neutral', C = 'china', T0 = '1937-01-01', WAR = '1941-12-07', END = '1945-08-15';
+  const joins = [[T0, N], [WAR, A]];
+  const taken = (d, back) => [[T0, N], [WAR, A], [d, J], [back || END, A]];
+  const k45 = {
+    'Japan (USA)': { name: 'Japan', group: J, label: [36.3, 138.6] },
+    'Korea (USSR)': { name: 'Korea (Japan)', group: J, label: [37.6, 127.8] }, 'Korea (USA)': { name: 'Korea (Japan)', group: J },
+    'Manchuria': { name: 'Manchukuo (Japan)', group: J, label: [45.5, 126.0] }, 'Taiwan': { name: 'Taiwan (Japan)', group: J },
+    'China': { name: 'China', group: C, label: [31.0, 107.0] },
+    'Tonkin': { name: 'French Indochina', groups: [[T0, N], ['1940-09-22', J], [END, N]], label: [15.5, 106.5] }, 'Annam': { name: 'French Indochina' }, 'Cochin China': { name: 'French Indochina' }, 'Laos': { name: 'French Indochina' }, 'Cambodia': { name: 'French Indochina' },
+    'Thailand': { name: 'Thailand', groups: [[T0, N], ['1941-12-21', J], [END, N]], label: [15.5, 101.0] },
+    'Burma': { name: 'Burma (Britain)', groups: taken('1942-05-20', '1945-05-03'), label: [21.5, 96.0] },
+    'India': { name: 'India (Britain)', groups: joins, label: [22.5, 79.0] }, 'Bangladesh': { name: 'India (Britain)' },
+    'Malaysia': { name: 'Malaya and Borneo (Britain)', groups: taken('1942-02-15'), label: [4.3, 102.0] },
+    'Indonesia': { name: 'Dutch East Indies', groups: taken('1942-03-09'), label: [-1.0, 113.5] }, 'Dutch Guinea': { name: 'Dutch East Indies' },
+    'Philippines': { name: 'Philippines (United States)', groups: taken('1942-05-06', '1945-07-05'), label: [16.5, 121.3] },
+    'Papua New Guinea': { name: 'New Guinea and Papua (Australia)', groups: joins, label: [-6.3, 144.5] },
+    'Australia': { name: 'Australia', groups: joins, label: [-24.5, 134.0] },
+    'USSR': { name: 'Soviet Union', groups: [[T0, N], ['1945-08-08', A]], label: [57.0, 118.0] },
+    'Mongolia': { name: 'Mongolia', groups: [[T0, N], ['1945-08-10', A]], label: [46.5, 103.0] },
+    'Tibet': { name: 'Tibet', group: N, quiet: true }, 'Xinjiang': { name: 'Sinkiang', group: N, quiet: true }, 'Nepal': { name: 'Nepal', group: N, quiet: true }
+  };
+  const k38 = {
+    'United States': { name: 'United States', groups: joins },
+    'Canada': { name: 'Canada', groups: joins, quiet: true },
+    'New Zealand': { name: 'New Zealand', groups: joins },
+    'Hong Kong': { name: 'Hong Kong (Britain)', groups: taken('1941-12-25'), small: true },
+    'Guam': { name: 'Guam (United States)', groups: taken('1941-12-10', '1944-08-10'), small: true },
+    'Saipan': { name: 'Mariana Islands (Japan)', groups: [[T0, J], ['1944-07-09', A]], small: true }
+  };
+  const byName = {}, conf = {};
+  const take = (file, keep) => JSON.parse(fs.readFileSync(file, 'utf8')).features.filter(f => f.geometry && f.properties.NAME in keep).forEach(f => {
+    const c = keep[f.properties.NAME];
+    // Shift everything east of the date line, then keep 88 E to 250 "E" and 48 S to 62 N.
+    let polys = polysOf(f.geometry).map(p => p.map(r => r.map(([x, y]) => [x < -20 ? x + 360 : x, y])));
+    polys = polys.filter(p => { const xs = p[0].map(q => q[0]); return Math.max(...xs) - Math.min(...xs) < 300; });  // drop rings broken across the date line
+    polys = clip(clip(clip(clip(polys, 0, '>', 88), 0, '<', 250), 1, '>', -48), 1, '<', 62);
+    polys = polys.filter(p => Math.abs(area(p[0])) > (c.small ? 0.0003 : 0.03));
+    if (!polys.length) return;
+    (byName[c.name] = byName[c.name] || []).push(...polys);
+    conf[c.name] = Object.assign(conf[c.name] || {}, c);
+  });
+  take(w45File, k45); take(w38File, k38);
+  const thin = ring => ring.length < 400 ? ring : ring.filter((q, i) => i % 2 === 0 || i === ring.length - 1);
+  const F = Object.entries(byName).map(([name, polys]) => {
+    const c = conf[name], extra = {}; ['group', 'groups', 'label', 'quiet'].forEach(p => { if (c[p]) extra[p] = c[p]; });
+    return feature(name, polys.map(p => p.map(thin)), extra);
+  });
+  write('world-war-2-pacific', {
+    credit: 'Borders from historical-basemaps by A. Ourednik (GPL-3.0), https://github.com/aourednik/historical-basemaps',
+    caption: 'Empires and countries as they stood when the Pacific war began. A territory turns red on the day Japan took its capital or its defenders surrendered, and blue again when the Allies took it back; front lines inside a territory are not drawn. Japan had also held the coast and the main cities of China since 1937 and 1938, and the north coast of New Guinea from 1942. Small islands are not drawn.',
+    groups: {
+      japan: { name: 'Japan and territory it held', color: '#a32a2a' },
+      allied: { name: 'Allies and their colonies', color: '#2b5797' },
+      china: { name: 'China, at war with Japan from 1937 (coast and main cities occupied)', color: '#3f7f6b' },
+      neutral: { name: 'Neutral, or not yet at war with Japan', color: '#9aa1ab', opacity: .12 }
+    },
+    features: F, places: PLACES['world-war-2-pacific']
+  });
+})();
+

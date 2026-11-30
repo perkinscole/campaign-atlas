@@ -34,7 +34,7 @@ Atlas.load('atlas', function (P) {
 
   // ---- Map -------------------------------------------------------------
   const HOME_BOUNDS = L.latLngBounds(M.bounds);
-  const map = L.map('map', { zoomControl: false, minZoom: 3, maxZoom: 16, zoomSnap: 0.25 });
+  const map = L.map('map', { zoomControl: false, minZoom: M.minZoom || 3, maxZoom: 16, zoomSnap: 0.25 });
   map.fitBounds(HOME_BOUNDS, { padding: [6, 6] });
   L.control.zoom({ position: 'topleft' }).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
