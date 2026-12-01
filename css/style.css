@@ -891,3 +891,7 @@ kbd { border-radius: 5px; font-size: .9em; }
 .reel-text small { color: var(--muted); font-size: .8rem; }
 .reel-text p { margin: 6px 0; font-size: .9rem; line-height: 1.45; }
 .paper .credit, .reel .credit { display: block; margin-top: 3px; font-size: .76rem; color: var(--muted); }
+
+/* At fractional zoom, Leaflet's own seam fix (mix-blend-mode: plus-lighter) draws bright lines where tiles
+   overlap by a fraction of a pixel. Overlap the tiles slightly and paint them normally instead. */
+.leaflet-container .leaflet-tile-container img.leaflet-tile { width: 257px !important; height: 257px !important; mix-blend-mode: normal; }

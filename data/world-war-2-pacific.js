@@ -144,7 +144,7 @@
       ],
       journal: [
         {
-          quote: 'With broken heart and head bowed in sadness but not in shame, I report … that today I must arrange terms for the surrender of the fortified islands of Manila Bay. … Please say to the nation that my troops and I have accomplished all that is humanly possible and that we have upheld the best traditions of the United States and its Army. … With profound regret and with continued pride in my gallant troops, I go to meet the Japanese commander.',
+          quote: 'With broken heart and head bowed in sadness but not in shame … I report … that today I must arrange terms for the surrender of the fortified islands of Manila Bay. … Please say to the nation that my troops and I have accomplished all that is humanly possible and that we have upheld the best traditions of the United States and its Army. … With profound regret and with continued pride in my gallant troops, I go to meet the Japanese commander.',
           who: 'Lt. Gen. Jonathan Wainwright', role: 'American commander in the Philippines, in his last radio message to President Roosevelt from Corregidor', side: 'allied',
           date: 'May 6, 1942', source: 'Radio message, quoted in Louis Morton, The Fall of the Philippines (U.S. Army official history, 1953)', portrait: 'wainwright',
           verified: true, ref: IA('TheFallOfThePhilippines', 'With broken heart and head bowed in sadness'), refTitle: 'Louis Morton, The Fall of the Philippines (U.S. Army official history, 1953)'

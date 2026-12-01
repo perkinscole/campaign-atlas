@@ -6,7 +6,8 @@ engagement begins. Open any battle to read what soldiers, commanders, and civili
 wrote at the time, alongside period images.
 
 Live atlases: **The American Revolution** (1775–1781), **The American Civil War**
-(1861–1865), and **World War II in Europe and North Africa** (1939–1945). More are
+(1861–1865), **World War I** (1914–1918), **World War II in Europe and North Africa**
+(1939–1945), and **World War II in Asia and the Pacific** (1937–1945). More are
 listed as planned in `data/index.js`.
 
 **Live site:** https://perkinscole.github.io/campaign-atlas/
