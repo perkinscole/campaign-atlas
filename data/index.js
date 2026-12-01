@@ -36,9 +36,15 @@ window.ATLAS_SITE = {
       cover: 'Into the Jaws of Death 23-0455M edit.jpg',
       grades: '6–12'
     },
+    {
+      id: 'world-war-2-pacific', status: 'live', period: true,
+      title: 'World War II in Asia and the Pacific', years: '1937–1945',
+      blurb: 'From Shanghai and Pearl Harbor to Tokyo Bay: Midway, Guadalcanal, the island campaigns, Burma, the incarceration of Japanese Americans, and the atomic bombs, told through government records, official histories, and captured diaries.',
+      cover: 'Douglas MacArthur lands Leyte1.jpg',
+      grades: '6–12'
+    },
     { id: 'war-of-1812', status: 'planned', title: 'The War of 1812', years: '1812–1815' },
     { id: 'mexican-american-war', status: 'planned', title: 'The Mexican-American War', years: '1846–1848' },
-    { id: 'world-war-2-pacific', status: 'planned', title: 'World War II: The Pacific', years: '1941–1945' },
     { id: 'korean-war', status: 'planned', title: 'The Korean War', years: '1950–1953' },
     { id: 'vietnam-war', status: 'planned', title: 'The Vietnam War', years: '1955–1975' }
   ],
